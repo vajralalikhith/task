@@ -1,0 +1,6 @@
+{
+  "name": "Taskly",
+  "description": "Glassmorphism Android task manager built with Kotlin, Jetpack Compose, and spring-driven motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
